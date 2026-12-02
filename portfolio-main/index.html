@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Prashant Patel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+
+</head>
+<body>
+
+    <canvas id="universe-bg"></canvas>
+    
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="herosection" id="home">
+        <div class="hero-content">
+            <h3>Hello!</h3>
+            <p>I'm Prashant, Full-Stack Developer</p>
+        </div>
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Prashant Patel">
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm currently looking to join a cross-functional team that values improving people's lives through accessible design.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>My Skills Tree</h2>
+        <div class="tree-branches">
+            <div class="tree-branch">
+                <h4>Frontend Development</h4>
+                <ul class="skill-list">
+                    <li><i class="fab fa-html5"></i> HTML</li>
+                    <li><i class="fab fa-css3-alt"></i> CSS</li>
+                    <li><i class="fab fa-js"></i> JavaScript</li>
+                    <li><i class="fab fa-react"></i> React</li>
+                </ul>
+            </div>
+            <div class="tree-branch">
+                <h4>Backend Development</h4>
+                <ul class="skill-list">
+                    <li><i class="fab fa-node-js"></i> Node.js</li>
+                    <li><i class="fas fa-code"></i> Express.js</li>
+                </ul>
+            </div>
+            <div class="tree-branch">
+                <h4>Databases</h4>
+                <ul class="skill-list">
+                    <li><i class="fas fa-database"></i> MongoDB</li>
+                    <li><i class="fas fa-server"></i> MySQL</li>
+                </ul>
+            </div>
+            <div class="tree-branch">
+                <h4>Tools & Version Control</h4>
+                <ul class="skill-list">
+                    <li><i class="fab fa-git-alt"></i> Git</li>
+                    <li><i class="fab fa-github"></i> GitHub</li>
+                    <li><i class="fas fa-laptop-code"></i> VS Code</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>wander-Hub</h3>
+                <p>A comprehensive platform built to streamline learning resources. Provides organized interface for students.</p>
+                <div class="project-tech-tags"><span>Full-Stack</span><span>HTML</span><span>CSS</span></div>
+                <div class="project-links">
+                    <a href=" https://wanderhub-se5f.onrender.com/listings" class="btn">Live Demo</a>
+                    <a href="https://github.com/prashant1dot/WanderHub" class="btn">GitHub</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3>ZOOM - Clone</h3>
+                <p>A responsive frontend replica of the university portal. Focused on clean typography and layout.</p>
+                <div class="project-tech-tags"><span>Frontend</span><span>HTML</span><span>CSS</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/prashant1dot/Zoom-main" class="btn">Live Demo</a>
+                    <a href="https://github.com/prashant1dot/Zoom-main" class="btn">GitHub</a>
+                </div>
+            </div>
+            <div class="project-card creative-project">
+                <h3>TO-DO List</h3>
+                <p>An interactive, creative web experience featuring a virtual starry sky with animations.</p>
+                <div class="project-tech-tags"><span>Interactive UI</span><span>JS</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/prashant1dot/TO-DO-List" class="btn">Live Demo</a>
+                    <a href="https://github.com/prashant1dot/TO-DO-List" class="btn">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="education-container">
+            <div class="education-card">
+                <h3>B.Tech (Computer Science)</h3>
+                <p>Pursuing | 7.19 CGPA</p>
+            </div>
+            <div class="education-card">
+                <h3>12th (MP Board)</h3>
+                <p>2023 | 82%</p>
+            </div>
+            <div class="education-card">
+                <h3>10th (MP Board)</h3>
+                <p>2021 | 78%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME SECTION -->
+    <section id="resume">
+        <h2>My Resume</h2>
+        <div class="resume-container">
+            <div class="resume-actions">
+                <a href="Resume.docx" class="btn" download>Download Resume</a>
+                <a href="Resume.pdf" class="btn" target="_blank">Full Screen View</a>
+            </div>
+            <!-- <div class="resume-preview">
+                <iframe src="Resume.pdf" width="100%" height="500px" style="border: none;"></iframe>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <a href="https://www.linkedin.com/in/prashant1dotpatel/" target="_blank" class="contact-card">
+                <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                <h3>LinkedIn</h3>
+            </a>
+            <a href="mailto:prashant72patel72@gmail.com" class="contact-card">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <h3>Email</h3>
+            </a>
+            <a href="tel:+919826291348" class="contact-card">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <h3>Phone</h3>
+            </a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
